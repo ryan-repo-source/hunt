@@ -1,0 +1,62 @@
+[
+    {
+        "image": "images/acces1.png",
+        "title": "HOOD RACK",
+        "features": ["Steel Power Coated", "Includes Removable Insert"]
+    },
+    {
+        "image": "images/acces2.png",
+        "title": "WINDSHIELD–GLASS",
+        "features": ["Tempered Safety Glass"]
+    },
+    {
+        "image": "images/acces3.png",
+        "title": "ROOF TOP",
+        "features": ["ABS Durable Plastic", "Available in Black"]
+    },
+    {
+        "image": "images/acces4.png",
+        "title": "ROOF MOUNTED BASKET",
+        "features": ["Add additional Storage Up Top", "65lb Capacity"]
+    },
+    {
+        "image": "images/acces5.png",
+        "title": "WINCH",
+        "features": ["3500lb Rope Winch", "Hand Held In/Out Remote"]
+    },
+    {
+        "image": "images/acces6.png",
+        "title": "14\" AND 22\" LED LIGHT BAR",
+        "features": ["Available in Green/White Color Combo", "Up to 12,000 Lumens"]
+    },
+    {
+        "image": "images/acces7.png",
+        "title": "BRUSH GUARD",
+        "features": ["Steel Full Front Grill Protection", "Power Coated 1 1/2\" Heavy Duty Steel"]
+    },
+    {
+        "image": "images/acces8.png",
+        "title": "SINGLE POINT WATERING SYSTEM",
+        "features": ["Maintain Battery Water Level Efficiency", "Includes Hand Pump"]
+    },
+    {
+        "image": "images/acces9.png",
+        "title": "STEEL BED COMBO",
+        "features": ["Folds Down All Three Sides", "Heavy Duty Steel With Power Dump"]
+    },
+    {
+        "image": "images/acces10.png",
+        "title": "ALUMINUM WHEELS",
+        "features": ["12 x 7 Aluminum Wheel Package", "Comes with 6 Ply Radial Tires"]
+    },
+    {
+        "image": "images/acces11.png",
+        "title": "ROUND LED LIGHTS",
+        "features": ["4.27 Watt Green and White LED Lights"]
+    },
+    {
+        "image": "images/acces12.png",
+        "title": "COLOR OPTIONS",
+        "features": ["Real Tree Camo"]
+    }
+]
